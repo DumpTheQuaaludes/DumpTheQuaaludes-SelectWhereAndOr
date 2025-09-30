@@ -54,6 +54,7 @@ employee table
 |5     |'Adam'          |'Jones'        |55050.50  |
 
 #### Problem 1: Write a statement that will query the above table for all employees named 'Steve' who earn more than $75,000.
+SELECT * FROM employee WHERE first_name = 'Steve' OR salary > 75000.00;
 
 - - -
 
@@ -68,7 +69,7 @@ employee table
 |5     |'Adam'          |'Jones'        |55050.50  |
 
 #### Problem 2: Write a statement that will query the above table for all employees who earn more than $100,000 or less than $50,000
-
+SELECT * FROM employee WHERE salary > 100000 OR salary < 50000;
 - - -
 
 ## Problem 3 
@@ -84,3 +85,4 @@ employee table
 #### Problem 3: Write a statement that will query the above table for all employees who earn more than $50,000 and are NOT named 'Steve'
 
 Hint: Look up the `NOT` and `IN` logical operators.
+SELECT * FROM employee WHERE first_name NOT IN ('Steve') AND salary > 50000.00;
